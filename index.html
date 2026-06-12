@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gunal Hincal · AI-Focused Business Analyst & Data/AI Specialist</title>
+  <meta name="description" content="Portfolio of Gunal Hincal, MSc · AI-focused Business Analyst & Data/AI Specialist. Generative AI, LLM systems, RAG architectures, and strategic analytics." />
+  <meta name="author" content="Gunal Hincal" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gunal Hincal · AI-Focused Business Analyst & Data/AI Specialist" />
+  <meta property="og:description" content="Generative AI · LLM Systems · RAG Architectures · Strategic Analytics" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/gh.JPG" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Apply saved/system theme before paint to avoid flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark">GH</span>
+      <span class="nav__name">Gunal Hincal</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+        <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__eyebrow">AI-Focused Business Analyst &amp; Data/AI Specialist</p>
+          <h1 class="hero__title">
+            Turning complex business problems into
+            <span class="grad-text">production-ready AI</span>.
+          </h1>
+          <p class="hero__lead">
+            I design Generative AI solutions, LLM-based pipelines, and analytical products across
+            banking, manufacturing, and enterprise environments, pairing deep AI engineering with
+            governance-aligned business analysis.
+          </p>
+          <div class="hero__tags">
+            <span>Generative AI</span>
+            <span>LLM Systems</span>
+            <span>RAG Architectures</span>
+            <span>Strategic Analytics</span>
+          </div>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">View my work</a>
+            <a class="btn btn--ghost" href="assets/Gunal_Hincal_CV.pdf" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="hero__photo-frame">
+            <img src="assets/gh.JPG" alt="Portrait of Gunal Hincal" loading="eager" />
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            <span class="hero__badge-text">
+              <span class="hero__badge-line">Currently at <strong>Akbank</strong> (via Etiya) · GenAI Products</span>
+              <span class="hero__badge-sub">GenAI &amp; analytics work</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Career Profile</h2>
+      </div>
+      <div class="about reveal">
+        <p class="about__lead">
+          AI-focused Business Analyst and data professional with hands-on experience designing
+          Generative AI solutions, LLM-based pipelines, and analytical products across banking,
+          manufacturing, and enterprise environments.
+        </p>
+        <p>
+          I combine deep technical capability in AI engineering (RAG architectures, multi-agent
+          systems, prompt design, and API integration) with strong business analysis skills
+          spanning requirements definition, stakeholder alignment, and governance-aligned delivery.
+          Currently I contribute to GenAI product initiatives at Akbank, translating complex business
+          requirements into AI-powered workflows. I'm experienced in communicating data findings
+          clearly to non-technical stakeholders and in structuring AI tools that are practical,
+          auditable, and production-ready.
+        </p>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="3">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Years in data &amp; AI</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="9">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Shipped AI projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="3">0</span>
+            <span class="stat__label">Industries served</span>
+          </div>
+          <div class="stat stat--text">
+            <span class="stat__num">MSc</span>
+            <span class="stat__label">MIS (ongoing)</span>
+            <span class="stat__note">Thesis: fine-tuning LLMs for domain-specific NLP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise / Key competencies -->
+    <section class="section" id="expertise">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Key Competencies</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">🧠</div>
+          <h3>Generative AI &amp; LLMs</h3>
+          <p>RAG pipelines, multi-agent systems, prompt engineering, function calling.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">⚙️</div>
+          <h3>AI Engineering</h3>
+          <p>Python, FastAPI, REST APIs, Azure OpenAI, vector databases.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🧭</div>
+          <h3>Business Analysis</h3>
+          <p>Requirements definition, stakeholder alignment, product flow mapping.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">📊</div>
+          <h3>Data Analysis &amp; Reporting</h3>
+          <p>SQL, Pandas, Power BI, statistical modeling, forecasting.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🔄</div>
+          <h3>Workflow Automation</h3>
+          <p>n8n, Power Automate, Make/Zapier, API orchestration.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">☁️</div>
+          <h3>Cloud &amp; Platforms</h3>
+          <p>Azure, GCP, Docker, Render, Supabase.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">🚦</div>
+          <h3>Project Delivery</h3>
+          <p>Agile/Scrum, RAID tracking, cross-functional coordination.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card__icon">💬</div>
+          <h3>Communication</h3>
+          <p>TR / EN bilingual, written &amp; verbal.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">Career Overview</h2>
+      </div>
+      <div class="timeline">
+        <article class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__meta">
+              <span class="tl__date">Dec 2025 - Present</span>
+            </div>
+            <h3 class="tl__role">Specialist, Business Analyst · AI &amp; GenAI Products</h3>
+            <p class="tl__org">Akbank Technology (via Etiya)</p>
+            <ul class="tl__points">
+              <li>Contributing to Generative AI and digital banking initiatives within Akbank's AI and Technology Architecture teams, focusing on next-generation AI-powered financial products.</li>
+              <li>Translating complex business requirements into functional GenAI specifications: defining product flows, data requirements, and integration touchpoints across architecture, data, and engineering teams.</li>
+              <li>Supporting the end-to-end lifecycle of AI initiatives from discovery and PoC to production rollout, ensuring alignment between technical delivery and business value.</li>
+              <li>Contributing to governance-aligned deployments via risk evaluation, compliance checks, and production-readiness assessments for GenAI solutions.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__meta"><span class="tl__date">Aug 2025 - Present</span></div>
+            <h3 class="tl__role">Private AI Instructor</h3>
+            <p class="tl__org">Independent · Remote</p>
+            <ul class="tl__points">
+              <li>Delivers applied AI training for business professionals: how to use AI tools efficiently in real-world workflows, covering LLM integration, prompt engineering, and automation platforms.</li>
+              <li>Designs hands-on sessions around practical use cases: document processing, workflow automation, and data-assisted decision-making for non-technical audiences.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__meta"><span class="tl__date">Aug 2025 - Dec 2025</span></div>
+            <h3 class="tl__role">Enterprise Generative AI Solutions Architect</h3>
+            <p class="tl__org">Skymod Technology · İzmir, TR</p>
+            <ul class="tl__points">
+              <li>Designed and delivered enterprise GenAI and RAG-based assistants that transform complex business data into actionable insights across manufacturing, banking, and retail sectors.</li>
+              <li>Developed multi-agent workflows for data retrieval, SQL reasoning, and automated reporting using the Skystudio low-code orchestration platform and API integrations.</li>
+              <li>Led prompt engineering and context design: building structured frameworks and memory-driven pipelines for reliable conversational and task-specific AI assistants.</li>
+              <li>Automated reporting and decision-support workflows through agent-based pipelines integrated into client systems.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__meta"><span class="tl__date">Feb 2024 - Jan 2025</span></div>
+            <h3 class="tl__role">AI/ML Solutions Architect</h3>
+            <p class="tl__org">Practicus AI · Remote</p>
+            <ul class="tl__points">
+              <li>Delivered platform-agnostic AI/ML solutions for B2B clients, improving data pipeline performance and model reliability.</li>
+              <li>Collaborated with stakeholders to translate business challenges into scalable AI and data science solutions.</li>
+              <li>Supported product testing, validation, and release readiness for AI-integrated products.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl reveal">
+          <div class="tl__dot"></div>
+          <div class="tl__body">
+            <div class="tl__meta"><span class="tl__date">Jan 2023 - Nov 2025</span></div>
+            <h3 class="tl__role">Teaching Assistant &amp; Bootcamp Mentor</h3>
+            <p class="tl__org">Miuul · Remote</p>
+            <ul class="tl__points">
+              <li>Mentored students across Data Science, Machine Learning, and AI bootcamps: supporting project development, technical skill growth, and real-world application of analytical methods.</li>
+              <li>Led workshops on Python, feature engineering, predictive modeling, and visualization with emphasis on industry use cases.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__index">04</span>
+        <h2 class="section__title">Selected Projects</h2>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Document Intelligence SaaS</h3>
+            <a class="project__link" href="https://document-intelligence-vaqj.onrender.com" target="_blank" rel="noopener" aria-label="Open live demo">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project__org">GunAI Solutions · Live</p>
+          <p>Production-ready SaaS (Flask + Claude Vision API) that extracts structured data from scanned invoices, generates pivot-table Excel exports, and delivers a bilingual TR/EN dashboard. PII masking, auto-deletion, and KVKK compliance for responsible AI in regulated environments.</p>
+          <div class="project__stack"><span>Flask</span><span>Claude Vision</span><span>Excel export</span><span>KVKK</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Book-Based RAG Chatbot</h3>
+            <a class="project__link" href="https://megapikyenidenchatbot-production.up.railway.app" target="_blank" rel="noopener" aria-label="Open live demo">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+          <p class="project__org">Megapik Yeniden · Live</p>
+          <p>Retrieval-Augmented Generation chatbot using the Gemini API and ChromaDB, enabling contextual semantic querying of a full-length book through a FastAPI backend. Deployed as a live, demonstrable web application.</p>
+          <div class="project__stack"><span>Gemini API</span><span>ChromaDB</span><span>FastAPI</span><span>RAG</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Azure OCR API</h3>
+            <a class="project__link" href="https://github.com/GunalHincal/azure-ocr-api" target="_blank" rel="noopener" aria-label="Open GitHub repository">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12 11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.8 1.3 2.6.9 0-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.6 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.7 5.3-5.2 5.6.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a>
+          </div>
+          <p class="project__org">Open source</p>
+          <p>Scalable RESTful API using Azure Computer Vision and FastAPI to automate text extraction from images and documents, supporting digitalization workflows and structured data processing.</p>
+          <div class="project__stack"><span>Azure CV</span><span>FastAPI</span><span>REST</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Speech-to-Text Transcription App</h3>
+          </div>
+          <p class="project__org">SaaS-ready</p>
+          <p>Web app (FastAPI + OpenAI Whisper) that transcribes audio/video files (MP3, WAV, MP4, FLAC, up to 500MB) into TXT, SRT, and JSON, with an integrated mini-game to engage users during processing.</p>
+          <div class="project__stack"><span>FastAPI</span><span>Whisper</span><span>SRT / JSON</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Text-to-Speech Tool</h3>
+          </div>
+          <p class="project__org">Utility</p>
+          <p>Python text-to-speech conversion tool using gTTS, enabling automated MP3 audio generation from text inputs for content and accessibility workflows.</p>
+          <div class="project__stack"><span>Python</span><span>gTTS</span><span>Accessibility</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Customer Complaint Automation</h3>
+          </div>
+          <p class="project__org">Chef Seasons</p>
+          <p>End-to-end automated workflow on the Skystudio platform that collects product complaints from multiple channels and triggers personalized response emails, significantly reducing manual processing time.</p>
+          <div class="project__stack"><span>Skystudio</span><span>Automation</span><span>Email</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Large-Scale Retail Demand Forecasting</h3>
+          </div>
+          <p class="project__org">Cevher Wheel</p>
+          <p>553K-row store-level forecasting system using LightGBM, XGBoost, and Random Forest, delivering trend analysis, seasonal patterns, and actionable inventory recommendations for management.</p>
+          <div class="project__stack"><span>LightGBM</span><span>XGBoost</span><span>Random Forest</span></div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__top">
+            <h3 class="project__title">Computer Vision Quality Control</h3>
+          </div>
+          <p class="project__org">Dardanel</p>
+          <p>Image-based defect detection and packaging inspection system (FastAPI + Claude Vision) for a manufacturing client, with annotated outputs designed for non-technical QC operators.</p>
+          <div class="project__stack"><span>FastAPI</span><span>Claude Vision</span><span>QC</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__index">05</span>
+        <h2 class="section__title">Technical Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skillset reveal">
+          <h3>Generative AI &amp; LLMs</h3>
+          <div class="chips">
+            <span>RAG pipelines</span><span>Multi-agent systems</span><span>Prompt engineering</span>
+            <span>Tool / function calling</span><span>Embedding optimization</span><span>Vector databases</span>
+          </div>
+        </div>
+        <div class="skillset reveal">
+          <h3>Programming &amp; APIs</h3>
+          <div class="chips">
+            <span>Python</span><span>SQL</span><span>FastAPI</span><span>REST APIs</span><span>Git</span><span>API orchestration</span>
+          </div>
+        </div>
+        <div class="skillset reveal">
+          <h3>Data &amp; ML Stack</h3>
+          <div class="chips">
+            <span>Scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>NLP</span>
+            <span>Pandas</span><span>NumPy</span><span>Data preprocessing</span>
+          </div>
+        </div>
+        <div class="skillset reveal">
+          <h3>Visualization</h3>
+          <div class="chips">
+            <span>Power BI</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span><span>Dashboard design</span>
+          </div>
+        </div>
+        <div class="skillset reveal">
+          <h3>Cloud &amp; Platforms</h3>
+          <div class="chips">
+            <span>Microsoft Azure (DP-900)</span><span>Azure OpenAI</span><span>GCP</span>
+            <span>Docker</span><span>Render</span><span>Supabase</span>
+          </div>
+        </div>
+        <div class="skillset reveal">
+          <h3>Automation &amp; Low-Code</h3>
+          <div class="chips">
+            <span>n8n</span><span>Power Automate</span><span>Zapier</span><span>Skystudio</span>
+            <span>Practicus AI Platform</span><span>Akbank GenAI Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="education">
+      <div class="section__head reveal">
+        <span class="section__index">06</span>
+        <h2 class="section__title">Education &amp; Certifications</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-col reveal">
+          <h3 class="edu-col__title">Education</h3>
+          <div class="edu">
+            <h4>M.Sc. in Management Information Systems <span class="edu__tag">Ongoing</span></h4>
+            <p class="edu__org">Sakarya University, Business Institute · Jan 2025 - Present</p>
+            <p class="edu__note">Thesis: Language model training and fine-tuning for domain-specific NLP applications.</p>
+          </div>
+          <div class="edu">
+            <h4>B.Sc. in Physical Education and Sports Teaching</h4>
+            <p class="edu__org">Hacettepe University, Faculty of Sport Sciences · 2006 - 2011</p>
+          </div>
+        </div>
+        <div class="edu-col reveal">
+          <h3 class="edu-col__title">Certifications &amp; Training</h3>
+          <ul class="cert-list">
+            <li><strong>DP-900: Microsoft Azure Data Fundamentals</strong> · KodeKloud, Oct 2024</li>
+            <li><strong>Data Analyst Bootcamp</strong> · Miuul, 2023 (140h)</li>
+            <li><strong>Data Scientist Bootcamp</strong> · Miuul, 2023 (4 months)</li>
+            <li><strong>Agile Bootcamp</strong> · Miuul, 2023 (70+ h)</li>
+            <li><strong>Data Engineering Mini Bootcamp</strong> · Veri Bilimi Okulu (VBO), 2023</li>
+            <li><strong>GenAI Fundamentals with Gemini</strong> · Multigroup Community, 2025</li>
+          </ul>
+          <p class="edu__note">Course certificates (Miuul): Python · SQL · Machine Learning · Feature Engineering · NLP · Recommendation Systems · CRM Analytics · Measurement Problems · Intro to Data Science.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="contact reveal">
+        <span class="section__index">07</span>
+        <h2 class="contact__title">Let's build something <span class="grad-text">intelligent</span>.</h2>
+        <p class="contact__lead">
+          Building <strong>GunAI Solutions</strong>: B2B AI automation services targeting the Gulf market.
+          GenAI product, analytics, and AI engineering work. Available in TR &amp; EN.
+        </p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:hincalgunal@gmail.com">Email me</a>
+          <a class="btn btn--ghost" href="https://wa.me/97470993417" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="contact__links">
+          <a href="mailto:hincalgunal@gmail.com">hincalgunal@gmail.com</a>
+          <a href="tel:+905343783847">+90 534 378 3847</a>
+          <a href="https://linkedin.com/in/gunalhincal" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/GunalHincal" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://medium.com/@hincalgunal" target="_blank" rel="noopener">Medium</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Gunal Hincal · AI-Focused Business Analyst &amp; Data/AI Specialist.</p>
+    <p class="footer__small">Built as a static site. Content sourced from CV.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
